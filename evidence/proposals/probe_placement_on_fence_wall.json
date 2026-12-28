@@ -1,0 +1,11 @@
+{
+ "kind": "V1",
+ "base": "/home/hatch/workspace/gb-bench/repo/assets/genre/fence_wall.py",
+ "base_sha": "053db77862a523ee",
+ "changes": "evidence probe: PLACEMENT key attempt on real fence_wall",
+ "overrides": {
+  "fence_type": "post_rail"
+ },
+ "facts": [],
+ "author": "adoption-gate evidence suite (Muse subagent, not a builder author)"
+}

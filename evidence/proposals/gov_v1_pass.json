@@ -1,0 +1,12 @@
+{
+ "kind": "V1",
+ "base": "examples/constraint_governor_config.py",
+ "base_sha": "8bc8834a9693c31f",
+ "changes": "deadband 0.10->0.20, cap 21->18 Mb/s",
+ "overrides": {
+  "deadband_frac": 0.2,
+  "cap_mbps": 18.0
+ },
+ "facts": [],
+ "author": "adoption-gate evidence suite (Muse subagent, not a builder author)"
+}

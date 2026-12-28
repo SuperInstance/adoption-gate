@@ -1,0 +1,2 @@
+{"author": "adoption-gate evidence suite (Muse subagent, not a builder author)", "base": "/home/hatch/workspace/gb-bench/repo/assets/genre/fence_wall.py", "changes": "evidence probe: PLACEMENT key attempt on real fence_wall", "kind": "V1", "reason": "key fence_type is PLACEMENT, not VARIANT", "step": "G1"}
+{"author": "adoption-gate evidence suite (Muse subagent, not a builder author)", "base": "examples/constraint_governor_config.py", "changes": "evidence probe: SMITH key attempt", "kind": "V1", "reason": "key max_refusals is SMITH, not VARIANT", "step": "G1"}

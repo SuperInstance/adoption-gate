@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adoption-gate"
+version = "0.1.0"
+description = "Adoption gate for model-proposed changes: PARAMS surface authority (VARIANT/PLACEMENT/SMITH), hashed INVARIANT blocks, clamp-recording resolve, deterministic mint checks, rejected.jsonl evidence"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["adoption-gate", "code-review", "invariants", "determinism", "agent-tooling"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+adoption-gate = "adoption_gate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,26 @@
+{
+ "kind": "V1",
+ "base": "/home/hatch/workspace/gb-bench/repo/assets/genre/fence_wall.py",
+ "base_sha": "053db77862a523ee",
+ "changes": "Qwen3-Coder-30B proposal: post-and-rail variant for the Codori lane (full override set as returned by the model)",
+ "overrides": {
+  "rail_length_m": 3.5,
+  "worm_angle_deg": 25,
+  "worm_height_m": 1.4,
+  "worm_rails": 8,
+  "rail_thickness_m": 0.12,
+  "stake_and_rider": true,
+  "post_spacing_m": 2.8,
+  "post_height_m": 1.5,
+  "post_rails": 4,
+  "wall_height_m": 1.0,
+  "wall_base_width_m": 0.8,
+  "wall_batter": 0.7,
+  "wall_rail_topped": false,
+  "disrepair": 0.15,
+  "rail_jitter_m": 0.02,
+  "prototypes": 4
+ },
+ "facts": [],
+ "author": "Qwen3-Coder-30B-A3B-Instruct on Thor :8001 (local model, real run 2026-12-28)"
+}

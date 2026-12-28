@@ -1,0 +1,11 @@
+{
+ "kind": "V1",
+ "base": "examples/constraint_governor_config.py",
+ "base_sha": "8bc8834a9693c31f",
+ "changes": "evidence probe: SMITH key attempt",
+ "overrides": {
+  "max_refusals": 9
+ },
+ "facts": [],
+ "author": "adoption-gate evidence suite (Muse subagent, not a builder author)"
+}

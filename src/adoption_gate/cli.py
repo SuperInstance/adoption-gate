@@ -15,7 +15,8 @@ def main(argv=None):
         return 2
     cmd, rest = argv[0], argv[1:]
     if cmd == "hash":
-        text = open(rest[0], encoding="utf-8").read()
+        with open(rest[0], encoding="utf-8") as fh:
+            text = fh.read()
         print(json.dumps({"file": rest[0], "file_sha": file_sha(rest[0]),
                           "invariant_hash": invariant_hash(text)}, sort_keys=True))
         return 0
@@ -30,7 +31,8 @@ def main(argv=None):
             else:
                 positional.append(rest[i])
                 i += 1
-        manifest = json.load(open(positional[0], encoding="utf-8"))
+        with open(positional[0], encoding="utf-8") as fh:
+            manifest = json.load(fh)
         verdict = run_gate(manifest, workdir=opts["workdir"],
                            registry=opts["registry"], rejected=opts["rejected"])
         print(json.dumps(verdict, sort_keys=True, indent=1))

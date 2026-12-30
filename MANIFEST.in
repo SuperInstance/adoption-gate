@@ -1,0 +1,6 @@
+include README.md LICENSE AGENTS.md
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include docs *.md
+global-exclude *.py[cod]
+global-exclude __pycache__/*

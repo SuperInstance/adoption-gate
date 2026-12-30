@@ -52,7 +52,8 @@ class Reject(Exception):
 
 # ---------------------------------------------------------------- surfaces
 def file_sha(path):
-    return hashlib.sha256(open(path, "rb").read()).hexdigest()[:16]
+    with open(path, "rb") as fh:
+        return hashlib.sha256(fh.read()).hexdigest()[:16]
 
 
 def invariant_blocks(text):
@@ -168,7 +169,8 @@ def g0_intake(manifest):
 def _load_target(path):
     if not os.path.isfile(path):
         raise Reject("G0", "target file not found: %s" % path)
-    text = open(path, encoding="utf-8").read()
+    with open(path, encoding="utf-8") as fh:
+        text = fh.read()
     return text, parse_params(text, path)
 
 

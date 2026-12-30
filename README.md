@@ -34,6 +34,24 @@ silently. The file declares its own edit authority, and the gate enforces it:
 G4 (texture smoke in the original spec) is a Blender/texture step and is out
 of scope for the headless gate; see "Lifted vs rewritten" below.
 
+## Install
+
+```console
+$ pip install adoption-gate         # installs the `adoption-gate` console script
+```
+
+or run from a source checkout without installing:
+
+```console
+$ PYTHONPATH=src python3 -m adoption_gate.cli hash examples/constraint_governor_config.py
+```
+
+Tests (pytest):
+
+```console
+$ python -m pytest -q tests
+```
+
 ## Use
 
 ```console
@@ -96,15 +114,18 @@ gate, not the builders.
 
 ## Evidence
 
-`evidence/` in the repository carries the four Duet Round 6 checks as run on
+The source repository carries the four Duet Round 6 checks as run on
 2026-12-28: the headless CLI run, the must-fail/must-pass suite
-(`tests/test_gate.py`, 12 tests), a real Qwen3-Coder-30B proposal against the
+(`tests/test_gate.py`), a real Qwen3-Coder-30B proposal against the
 real `fence_wall.py` (adopted at G5; raw model response preserved), the
 constraint-governor non-geometry target, and the resulting `adopted.jsonl` /
-`rejected.jsonl`. See `evidence/README.md`.
+`rejected.jsonl`.
 
 ## Development
 
 ```console
-$ python -m unittest discover -s tests     # stdlib only, no pytest needed
+$ python -m pytest -q tests
 ```
+
+The gate is stdlib-only and holds no open file handles: the suite passes
+under `python -W error::ResourceWarning -m pytest -q tests`.
